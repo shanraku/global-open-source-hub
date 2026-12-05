@@ -3,1728 +3,1718 @@
   "source": "Jobicy public Jobs API",
   "sourceUrl": "https://jobicy.com/jobs-rss-feed",
   "apiUrl": "https://jobicy.com/api/jobs?count=100",
-  "fetchedAt": "2026-11-24T06:05:35.222Z",
+  "fetchedAt": "2026-12-05T11:07:48.111Z",
   "publicationWindow": "The provider API returns listings published in the last 7 days; new listings may appear after a 3-hour delay.",
   "attribution": "Every listing is attributed to Jobicy and links to its canonical Jobicy page.",
   "jobs": [
     {
-      "id": "164029",
-      "title": "New Business Account Executive (Hebrew speaker)",
-      "company": "Twilio",
-      "location": "Ireland, Spain, UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means th",
-      "publishedAt": "2026-11-23T18:35:14+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164029-new-business-account-executive-hebrew-speaker",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164027",
-      "title": "New Business Account Executive (French speaker)",
-      "company": "Twilio",
-      "location": "Ireland, Spain, UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means th",
-      "publishedAt": "2026-11-23T18:34:42+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164027-new-business-account-executive-french-speaker",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164025",
-      "title": "Senior Technical Product Manager",
-      "company": "Airalo",
-      "location": "Spain",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building&hellip;",
-      "publishedAt": "2026-11-23T18:34:00+00:00",
-      "salary": {
-        "min": 81600,
-        "max": 122400,
-        "currency": "EUR",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/164025-senior-technical-product-manager-3",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164022",
-      "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
-      "company": "Canonical",
-      "location": "LATAM, Canada, USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
-      "publishedAt": "2026-11-23T18:31:54+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164022-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164021",
-      "title": "Software Engineer - Ubuntu Server Certification",
-      "company": "Canonical",
-      "location": "LATAM, Canada, USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Canonical is hiring a software engineer to join the Server Certification team. The Certification team develops Python based testing tools used to test Ubuntu Server on the latest enterprise hardware ensuring Ubuntu users have the best experience with their hardware. We work at the interface of hardware and software, so the ideal candidate is a&hellip;",
-      "publishedAt": "2026-11-23T18:31:52+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164021-software-engineer-ubuntu-server-certification",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164020",
-      "title": "Software Engineer (Python/Linux/Packaging)",
-      "company": "Canonical",
-      "location": "LATAM, Canada, USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, a",
-      "publishedAt": "2026-11-23T18:31:32+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164020-software-engineer-python-linux-packaging",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164019",
-      "title": "Software Engineer - Python - Cloud - graduate level",
-      "company": "Canonical",
-      "location": "LATAM, Canada, USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, a",
-      "publishedAt": "2026-11-23T18:31:30+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164019-software-engineer-python-cloud-graduate-level",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164017",
-      "title": "MuleSoft Development Engineer",
-      "company": "Veeam Software",
-      "location": "Czechia",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Entry-Level, Junior",
-      "excerpt": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security,&hellip;",
-      "publishedAt": "2026-11-23T18:30:24+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164017-mulesoft-development-engineer",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164016",
-      "title": "Senior Technical Support Engineer, EMEA",
-      "company": "Horizon3.ai",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Get to Know Us Horizon3.ai is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale a",
-      "publishedAt": "2026-11-23T18:30:21+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164016-senior-technical-support-engineer-emea",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164015",
-      "title": "Solutions Architect, Onchain Compliance - EMEA",
-      "company": "TRM Labs",
-      "location": "EMEA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and",
-      "publishedAt": "2026-11-23T18:30:18+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164015-solutions-architect-onchain-compliance-emea",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164013",
-      "title": "Senior Account Executive - ANZ",
-      "company": "Dropbox",
-      "location": "Australia, New Zealand",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "Role Description As an Senior Account Executive in ANZ, you will grow customer relationships and revenue with Dropbox Core as your primary product. You will be developing existing accounts, and also creating and closing new-business opportunities across your assigned territory. You will understand how customers work, identify where they can gain more value f",
-      "publishedAt": "2026-11-23T18:25:43+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164013-senior-account-executive-anz",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164012",
-      "title": "Technical Fashion Designer",
-      "company": "Fresh Prints",
-      "location": "Philippines",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Help Build the Next Chapter of Product Development at Fresh Prints Hi, I’m Andy, the Product Development Manager at Fresh Prints. Before Fresh Prints, I spent five years with a national fashion retail group in the Philippines, working my way from graphic designer to creative lead. When I joined Fresh Prints as a graphic designer&hellip;",
-      "publishedAt": "2026-11-23T18:25:42+00:00",
-      "salary": {
-        "min": 700,
-        "max": 900,
-        "currency": "",
-        "period": "monthly"
-      },
-      "url": "https://jobicy.com/jobs/164012-technical-fashion-designer",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164011",
-      "title": "Senior Technical Recruiter (Global)",
-      "company": "BJAK",
-      "location": "Singapore",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T18:25:21+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164011-senior-technical-recruiter-global",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164010",
-      "title": "APJ Communications Lead",
-      "company": "Dropbox",
-      "location": "Australia",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "Role Description Dropbox is looking for an APJ Communications Lead based in Australia or Japan to strengthen our reputation and support business priorities across Australia, Japan, South Korea, Singapore, and India. You’ll shape how customers, media, and industry leaders understand Dropbox as we expand beyond file storage into AI-powered work. You’ll partner",
-      "publishedAt": "2026-11-23T18:25:02+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164010-apj-communications-lead",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164009",
-      "title": "Senior Customer AI Engineer - Token Factory",
-      "company": "Nebius",
-      "location": "Singapore",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. ",
-      "publishedAt": "2026-11-23T18:25:01+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164009-senior-customer-ai-engineer-token-factory-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164008",
-      "title": "In-House CRA ( Australia)",
-      "company": "Alimentiv",
-      "location": "Australia",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD compounds in development.We operate as a private, profit-wit",
-      "publishedAt": "2026-11-23T18:24:59+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164008-in-house-cra-australia",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164007",
-      "title": "Product Development Associate (Fashion Designer)",
-      "company": "Fresh Prints",
-      "location": "Philippines",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Help Build the Next Chapter of Product Development at Fresh Prints Hi, I’m Andy, the Product Development Manager at Fresh Prints. Before Fresh Prints, I spent five years with a national fashion retail group in the Philippines, working my way from graphic designer to creative lead. When I joined Fresh Prints as a graphic designer&hellip;",
-      "publishedAt": "2026-11-23T18:24:57+00:00",
-      "salary": {
-        "min": 700,
-        "max": 900,
-        "currency": "USD",
-        "period": "monthly"
-      },
-      "url": "https://jobicy.com/jobs/164007-product-development-associate-fashion-designer",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164006",
-      "title": "Senior Manager, Revenue Operations Systems",
-      "company": "Karbon",
-      "location": "Philippines",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "About Karbon Karbon is the global leader in AI-powered practice management software for accounting firms. We provide an award-winning cloud platform that helps tens of thousands of accounting professionals work more efficiently and collaboratively every day. With customers in 40 countries, we have grown into a globally distributed team across the US, Austral",
-      "publishedAt": "2026-11-23T18:24:55+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164006-senior-manager-revenue-operations-systems",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164005",
-      "title": "VIP Relationship Manager",
-      "company": "Consensys",
-      "location": "APAC",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with&hellip;",
-      "publishedAt": "2026-11-23T18:24:53+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164005-vip-relationship-manager",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164004",
-      "title": "Senior Account Executive, APAC",
-      "company": "Paddle",
-      "location": "Singapore",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "What do we do? Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payment fragmentation. It’s faster, safer, cheaper, and,&",
-      "publishedAt": "2026-11-23T18:24:51+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/164004-senior-account-executive-apac",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164003",
-      "title": "Key Partner Executive",
-      "company": "Rithum",
+      "id": "167496",
+      "title": "Director, Product Marketing, Core Experience",
+      "company": "Life360",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Director",
-      "excerpt": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimize operations across channels, scale product offerings and enhance margins. Today, more than 40,0",
-      "publishedAt": "2026-11-23T17:56:20+00:00",
+      "excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch.&hellip;",
+      "publishedAt": "2026-12-05T07:48:44+00:00",
+      "salary": {
+        "min": 175000,
+        "max": 256500,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/167496-director-product-marketing-core-experience",
+      "source": "Jobicy"
+    },
+    {
+      "id": "167495",
+      "title": "Commercial Account Executive",
+      "company": "Socket",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love Socket (just check out their tweets to see for yourself!) Founded by Feross&hellip;",
+      "publishedAt": "2026-12-05T07:48:41+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/167495-commercial-account-executive-10",
+      "source": "Jobicy"
+    },
+    {
+      "id": "167494",
+      "title": "Customer Success Manager",
+      "company": "PathAI",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "PathAI's mission is to improve patient outcomes with AI-powered pathology. Our platform promises substantial improvements to the accuracy of diagnosis and the efficacy of treatment of diseases like cancer, leveraging modern approaches in machine learning and artificial intelligence. We have a track record of success in deploying AI algorithms for histopathol",
+      "publishedAt": "2026-12-05T07:48:24+00:00",
+      "salary": {
+        "min": 64500,
+        "max": 99000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/167494-customer-success-manager-72",
+      "source": "Jobicy"
+    },
+    {
+      "id": "167492",
+      "title": "Research Engineer - Distributed Training",
+      "company": "Prime Intellect",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. Our platform, Lab, unifies compute, environments, evaluations, secure sandboxes, high-performance training, and deployment into one full-stack system for post-training at frontier",
+      "publishedAt": "2026-12-05T07:48:21+00:00",
       "salary": {
         "min": 150000,
-        "max": 210000,
+        "max": 350000,
         "currency": "USD",
         "period": "yearly"
       },
-      "url": "https://jobicy.com/jobs/164003-key-partner-executive",
+      "url": "https://jobicy.com/jobs/167492-research-engineer-distributed-training",
       "source": "Jobicy"
     },
     {
-      "id": "164002",
-      "title": "Director, Enhanced Care Management",
-      "company": "Vynca",
+      "id": "167491",
+      "title": "Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) — Remote | Telehealth | Full-Time or Part-Time | Multiple States",
+      "company": "Legion Health",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Director",
-      "excerpt": "Join the dynamic journey at Vynca, where we're passionate about transforming care for individuals with complex needs. We’re more than just a team; we're a close-knit community. Our shared commitment to caring for each other and those we serve is what sets us apart. Guided by our unwavering core values: Excellence, Compassion, Curiosity, and Integrity,&hellip",
-      "publishedAt": "2026-11-23T17:56:07+00:00",
+      "excerpt": "[We show compassion to heal minds.] About Legion Health Legion Health is a technology-forward psychiatry company delivering world-class outpatient mental health care while expanding access for patients through insurance. We are seeking exceptional Psychiatric Mental Health Nurse Practitioners (PMHNPs) across the United States who are passionate about evidenc",
+      "publishedAt": "2026-12-05T07:48:18+00:00",
       "salary": {
-        "min": 145000,
-        "max": 160000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/164002-director-enhanced-care-management",
-      "source": "Jobicy"
-    },
-    {
-      "id": "164000",
-      "title": "Welding Sales Manager",
-      "company": "Standard Bots",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Standard Bots Standard Bots is America's largest manufacturer of AI-native industrial robots. Full-stack robots—hardware, software, and AI—all designed and assembled in Glen Cove, New York. The company makes AI-native robots anyone can buy and deploy, with customers ranging from family-owned machine shops to the Fortune 500. Customers include Sunoco, L",
-      "publishedAt": "2026-11-23T17:56:05+00:00",
-      "salary": {
-        "min": 190000,
-        "max": 225000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/164000-welding-sales-manager",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163999",
-      "title": "Enterprise Account Executive (Manufacturing)",
-      "company": "AssetWatch",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every day. We are a devoted and capable team that includes world-renowned engineers and distinguished business leaders united by a common goal – To buil",
-      "publishedAt": "2026-11-23T17:55:40+00:00",
-      "salary": {
-        "min": 245000,
-        "max": 361000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163999-enterprise-account-executive-manufacturing-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163997",
-      "title": "Performance Marketer (Remote - Worldwide)",
-      "company": "EverAI",
-      "location": "Anywhere",
-      "types": [
-        "Contract"
-      ],
-      "level": "Director",
-      "excerpt": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "publishedAt": "2026-11-23T17:55:38+00:00",
-      "salary": {
-        "min": 47000,
-        "max": 65000,
-        "currency": "EUR",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163997-performance-marketer-remote-worldwide",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163996",
-      "title": "Client Strategy Associate",
-      "company": "Rithum",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimize operations across channels, scale product offerings and enhance margins. Today, more than 40,0",
-      "publishedAt": "2026-11-23T17:55:36+00:00",
-      "salary": {
-        "min": 28,
-        "max": 30,
-        "currency": "USD",
-        "period": "hourly"
-      },
-      "url": "https://jobicy.com/jobs/163996-client-strategy-associate",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163995",
-      "title": "Software Engineer, AI Transformation",
-      "company": "Goodleap",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About GoodLeap: GoodLeap is a technology company delivering best-in-class financing and software products for sustainable solutions, from solar panels and batteries to energy-efficient HVAC, heat pumps, roofing, windows, and more. Over 1 million homeowners have benefited from our simple, fast, and frictionless technology that makes the adoption of these prod",
-      "publishedAt": "2026-11-23T17:55:34+00:00",
-      "salary": {
-        "min": 106100,
-        "max": 145100,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163995-software-engineer-ai-transformation",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163993",
-      "title": "Visual Designer",
-      "company": "R/GA",
-      "location": "Argentina",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "About R/GA R/GA is a global digital innovation agency specializing in digital product development, brand transformation, media, and communications for major companies. We are on a mission to help companies grow by enabling them to change, across their business, the experience they offer and the campaigns that take them to market. Our work tends to&hellip;",
-      "publishedAt": "2026-11-23T17:55:32+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163993-visual-designer-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163992",
-      "title": "Staff AI Research Engineer",
-      "company": "Standard Bots",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Standard Bots At Standard Bots, we're revolutionizing real-world automation by making robotic systems accessible to everyone. Our AI-powered platform enables robots to tackle unprecedented challenges through an intuitive instruction interface, bringing the power of software automation to physical spaces. About the Role We're seeking a Staff AI Research",
-      "publishedAt": "2026-11-23T17:55:30+00:00",
-      "salary": {
-        "min": 250000,
+        "min": 150000,
         "max": 300000,
         "currency": "USD",
         "period": "yearly"
       },
-      "url": "https://jobicy.com/jobs/163992-staff-ai-research-engineer",
+      "url": "https://jobicy.com/jobs/167491-staff-psychiatric-mental-health-nurse-practitioner-pmhnp-remote-telehealth-full-time-or-part-time-multiple-states",
       "source": "Jobicy"
     },
     {
-      "id": "163991",
-      "title": "Customer Success Manager",
-      "company": "AssetWatch",
-      "location": "Canada, USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every day. We are a devoted and capable team that includes world-renowned engineers and distinguished business leaders united by a common goal – To buil",
-      "publishedAt": "2026-11-23T17:55:28+00:00",
-      "salary": {
-        "min": 77000,
-        "max": 112000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163991-customer-success-manager-65",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163990",
-      "title": "Reseller Sales Specialist - Chicago, IL",
-      "company": "Huntress",
+      "id": "167490",
+      "title": "Enterprise Customer Success Manager",
+      "company": "Zocks",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Director",
-      "excerpt": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
-      "publishedAt": "2026-11-23T17:53:19+00:00",
-      "salary": {
-        "min": 175000,
-        "max": 185000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163990-reseller-sales-specialist-chicago-il",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163989",
-      "title": "Senior Security Engineer, Threat Intelligence (Cyber - Threat Hunting)",
-      "company": "CoreWeave",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate ",
-      "publishedAt": "2026-11-23T17:53:17+00:00",
-      "salary": {
-        "min": 182000,
-        "max": 242000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163989-senior-security-engineer-threat-intelligence-cyber-threat-hunting",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163988",
-      "title": "Growth Product Leader",
-      "company": "iFIT",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them&h",
-      "publishedAt": "2026-11-23T17:53:16+00:00",
-      "salary": {
-        "min": 180000,
-        "max": 200000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163988-growth-product-leader",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163987",
-      "title": "Reseller Sales Specialist - Austin, TX",
-      "company": "Huntress",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
-      "publishedAt": "2026-11-23T17:53:14+00:00",
-      "salary": {
-        "min": 105000,
-        "max": 111000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163987-reseller-sales-specialist-austin-tx",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163986",
-      "title": "Senior Security Engineer, Threat Intelligence (Cyber - Actor Analysis)",
-      "company": "CoreWeave",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate ",
-      "publishedAt": "2026-11-23T17:53:12+00:00",
-      "salary": {
-        "min": 182000,
-        "max": 242000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163986-senior-security-engineer-threat-intelligence-cyber-actor-analysis",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163985",
-      "title": "FP&A Manager - Subscriptions",
-      "company": "iFIT",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them&h",
-      "publishedAt": "2026-11-23T17:53:10+00:00",
-      "salary": {
-        "min": 130000,
-        "max": 140000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163985-fpa-manager-subscriptions",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163984",
-      "title": "GTM Systems Engineer",
-      "company": "Roboflow",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We’re building the tools, community, and resources needed to make the world programmable with artificial intelligence. Roboflow simplifies building and using&hellip;",
-      "publishedAt": "2026-11-23T17:53:08+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163984-gtm-systems-engineer",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163983",
-      "title": "Enterprise Sales Director",
-      "company": "Chili Piper",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "About Chili Piper Chili Piper is a B2B SaaS company that helps GTM teams turn inbound leads into qualified meetings - instantly. Our Demand Conversion Platform makes it easier for buyers and sellers to connect fast, without the usual friction in the funnel. We’re a fully remote, global team that loves building solutions that truly&hellip;",
-      "publishedAt": "2026-11-23T17:53:07+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163983-enterprise-sales-director-5",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163982",
-      "title": "Procurement Specialist",
-      "company": "Huntress",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
-      "publishedAt": "2026-11-23T17:53:05+00:00",
-      "salary": {
-        "min": 100000,
-        "max": 115000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163982-procurement-specialist-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163981",
-      "title": "Senior Data Platform Engineer - Weights & Biases",
-      "company": "CoreWeave",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate ",
-      "publishedAt": "2026-11-23T17:53:03+00:00",
-      "salary": {
-        "min": 165000,
-        "max": 242000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163981-senior-data-platform-engineer-weights-biases",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163980",
-      "title": "Staff Software Engineer, Backend",
-      "company": "VTEX",
-      "location": "Brazil",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "ABOUT THE ROLE We are looking for a Senior Software Engineer (L4) to join VTEX’s DOM team, working on one of the most strategic initiatives in the platform: the evolution of our Order Management and Order Allocation systems. In this role, you will help design and build a new agent-based order workflow, enabling merchants to&hellip;",
-      "publishedAt": "2026-11-23T17:26:51+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163980-staff-software-engineer-backend-3",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163979",
-      "title": "Solutions Partner",
-      "company": "Skillsoft",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "At Skillsoft, we believe skills fuel growth. Our mission is to empower every organization and every learner to turn constant change into continuous growth. As part of the team, your skills will help organizations understand what skills they have, what they need next, and how to apply them in ways that drive real performance and&hellip;",
-      "publishedAt": "2026-11-23T17:26:49+00:00",
-      "salary": {
-        "min": 80000,
-        "max": 90000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163979-solutions-partner",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163978",
-      "title": "Senior Revenue Accountant",
-      "company": "Cologix, Inc.",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45+ digital edge and Scalelogix℠ hyperscale edge data centers in 13 markets across the United States and Canada along with a carrier-dense ecosystem of 710+ ne",
-      "publishedAt": "2026-11-23T17:26:30+00:00",
-      "salary": {
-        "min": 90000,
-        "max": 105000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163978-senior-revenue-accountant-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163977",
-      "title": "Sr. Human Resources Business Partner",
-      "company": "Vynca",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Join the dynamic journey at Vynca, where we're passionate about transforming care for individuals with complex needs. We’re more than just a team; we're a close-knit community. Our shared commitment to caring for each other and those we serve is what sets us apart. Guided by our unwavering core values: Excellence, Compassion, Curiosity, and Integrity,&hellip",
-      "publishedAt": "2026-11-23T17:26:28+00:00",
-      "salary": {
-        "min": 115000,
-        "max": 135000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163977-sr-human-resources-business-partner",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163976",
-      "title": "Territory Manager (South West Saskatchewan)",
-      "company": "Halter",
-      "location": "Canada",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
-      "publishedAt": "2026-11-23T17:26:26+00:00",
-      "salary": {
-        "min": 160000,
-        "max": 160000,
-        "currency": "CAD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163976-territory-manager-south-west-saskatchewan",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163975",
-      "title": "Senior Software Engineer (Platform Engineer), Cloud Storage",
-      "company": "VTEX",
-      "location": "Brazil",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "ABOUT THE ROLE As a Senior Software Engineer on Cloud Storage, you will join the core team responsible for the data backbone of our platform. We are looking for a platform-minded engineer to build and operate an ecosystem that encompasses everything from SQL (Aurora, RDS Postgres, SQL Server) and key-value stores (Redis/Valkey, DynamoDB) to Search&hellip;",
-      "publishedAt": "2026-11-23T17:26:24+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163975-senior-software-engineer-platform-engineer-cloud-storage",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163974",
-      "title": "Senior Director, Commercial Operations",
-      "company": "Skillsoft",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "At Skillsoft, we believe skills fuel growth. Our mission is to empower every organization and every learner to turn constant change into continuous growth. As part of the team, your skills will help organizations understand what skills they have, what they need next, and how to apply them in ways that drive real performance and&hellip;",
-      "publishedAt": "2026-11-23T17:26:23+00:00",
-      "salary": {
-        "min": 215000,
-        "max": 235000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163974-senior-director-commercial-operations-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163973",
-      "title": "IT Systems DevOps Engineer",
-      "company": "Cologix, Inc.",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45+ digital edge and Scalelogix℠ hyperscale edge data centers in 13 markets across the United States and Canada along with a carrier-dense ecosystem of 710+ ne",
-      "publishedAt": "2026-11-23T17:26:21+00:00",
-      "salary": {
-        "min": 100000,
-        "max": 130000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163973-it-systems-devops-engineer-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163972",
-      "title": "Data Engineering Intern",
-      "company": "Wurl",
-      "location": "Canada, USA",
-      "types": [
-        "Internship"
-      ],
-      "level": "Senior",
-      "excerpt": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers to the right content and ads. Our technology and data-driven solutions help companies reach new&hellip",
-      "publishedAt": "2026-11-23T17:26:19+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163972-data-engineering-intern",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163971",
-      "title": "Territory Manager (Pennsylvania)",
-      "company": "Halter",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
-      "publishedAt": "2026-11-23T17:26:17+00:00",
-      "salary": {
-        "min": 140000,
-        "max": 165000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163971-territory-manager-pennsylvania",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163967",
-      "title": "Product Manager - AI Investing",
-      "company": "BJAK",
-      "location": "Austria",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:50:20+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163967-product-manager-ai-investing",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163966",
-      "title": "Product Engineer - AI Stockbroking",
-      "company": "BJAK",
-      "location": "Austria",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:50:03+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163966-product-engineer-ai-stockbroking",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163965",
-      "title": "Product Manager - AI Finance",
-      "company": "BJAK",
-      "location": "Germany",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:50:01+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163965-product-manager-ai-finance",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163964",
-      "title": "Product Owner, Technical - AI Stockbroking",
-      "company": "BJAK",
-      "location": "Ireland",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:49:59+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163964-product-owner-technical-ai-stockbroking",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163963",
-      "title": "Product Owner, Technical - AI Investing",
-      "company": "BJAK",
-      "location": "Ireland",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:49:57+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163963-product-owner-technical-ai-investing",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163961",
-      "title": "Product Engineer - AI Neobank",
-      "company": "BJAK",
-      "location": "Austria",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:49:34+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163961-product-engineer-ai-neobank",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163960",
-      "title": "Principal Software Engineer",
-      "company": "BJAK",
-      "location": "Austria",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "The Role BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them. The Principal Software Engineer owns technical direction and execution for major products and systems. This is a hands-on",
-      "publishedAt": "2026-11-23T12:49:31+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163960-principal-software-engineer-3",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163959",
-      "title": "Lead Software Engineer",
-      "company": "BJAK",
-      "location": "Austria",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "The Role BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them. The Lead Software Engineer owns technical direction and execution for major products and systems. This is a hands-on&hell",
-      "publishedAt": "2026-11-23T12:49:29+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163959-lead-software-engineer-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163958",
-      "title": "Product Engineer - AI Investing",
-      "company": "BJAK",
-      "location": "Austria",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:49:27+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163958-product-engineer-ai-investing",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163957",
-      "title": "Technical Product Manager",
-      "company": "BJAK",
-      "location": "Spain",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:49:25+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163957-technical-product-manager-5",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163956",
-      "title": "Product Manager - AI Neobank App",
-      "company": "BJAK",
-      "location": "Netherlands",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:49:23+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163956-product-manager-ai-neobank-app",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163955",
-      "title": "Product Lead - AI Neobank App",
-      "company": "BJAK",
-      "location": "Germany",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:48:57+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163955-product-lead-ai-neobank-app",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163954",
-      "title": "Product Owner, Technical - AI Finance",
-      "company": "BJAK",
-      "location": "Spain",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:48:55+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163954-product-owner-technical-ai-finance",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163953",
-      "title": "Mobile UI Designer",
-      "company": "BJAK",
-      "location": "Ireland",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:48:53+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163953-mobile-ui-designer",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163952",
-      "title": "NOC Incident Manager",
-      "company": "Airalo",
-      "location": "Spain",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building&hellip;",
-      "publishedAt": "2026-11-23T12:48:51+00:00",
-      "salary": {
-        "min": 64800,
-        "max": 97200,
-        "currency": "EUR",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163952-noc-incident-manager",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163951",
-      "title": "Product Designer (UI/UX)",
-      "company": "BJAK",
-      "location": "Sweden",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:48:49+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163951-product-designer-ui-ux",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163950",
-      "title": "NOC Engineer Level 2",
-      "company": "Airalo",
-      "location": "Europe",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building&hellip;",
-      "publishedAt": "2026-11-23T12:48:48+00:00",
-      "salary": {
-        "min": 48000,
-        "max": 72000,
-        "currency": "EUR",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163950-noc-engineer-level-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163948",
-      "title": "Lead Brand Designer",
-      "company": "BJAK",
-      "location": "France",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:48:22+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163948-lead-brand-designer-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163946",
-      "title": "Mobile Engineer - AI Finance Agent",
-      "company": "BJAK",
-      "location": "Poland",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:48:20+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163946-mobile-engineer-ai-finance-agent",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163945",
-      "title": "Actuary, UK",
-      "company": "Lemonade",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "We’re looking for a technically savvy Pricing Actuary to join the UK team and support pricing adequacy, accuracy, and competitiveness of our European products. You will contribute your actuarial expertise as part of an interdisciplinary team that includes data scientists, insurance Product and Underwriting professionals. Working in collaboration, you’ll help",
-      "publishedAt": "2026-11-23T12:48:18+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163945-actuary-uk-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163944",
-      "title": "Strategic Account Executive, France",
-      "company": "GitLab",
-      "location": "France",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure softwa",
-      "publishedAt": "2026-11-23T12:48:16+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163944-strategic-account-executive-france-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163943",
-      "title": "Senior Platform Engineer, Core Platform Team (100% Remote within Poland)",
-      "company": "Docplanner",
-      "location": "Poland",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Welcome to the good side of tech At Docplanner, we’re on a mission to help people live longer, healthier lives. We built the ultimate healthcare powerhouse: doctors partnered with AI. Having already built one of the world’s largest digital healthcare ecosystems—simplifying practice management for doctors and making care instantly accessible for millions of p",
-      "publishedAt": "2026-11-23T12:47:46+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163943-senior-platform-engineer-core-platform-team-100-remote-within-poland",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163941",
-      "title": "Staff Software Engineer",
-      "company": "BJAK",
-      "location": "Austria",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "The Role BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them. The Staff Software Engineer owns technical direction and execution for major products and systems. This is a hands-on&hel",
-      "publishedAt": "2026-11-23T12:47:44+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163941-staff-software-engineer-17",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163940",
-      "title": "CLX Property Advocate, UK",
-      "company": "Lemonade",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "We're looking for a CLX Property Advocate to help our UK customers through some of the most stressful moments they'll face as policyholders. You'll join our Claims Experience team and own property claims from first report to resolution, keeping every interaction fast, fair, and caring. This role is remote, and you'll need to be online&hellip;",
-      "publishedAt": "2026-11-23T12:47:43+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163940-clx-property-advocate-uk-3",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163939",
-      "title": "SMB Account Executive | France | Remote",
-      "company": "Grafana Labs",
-      "location": "France",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observab",
-      "publishedAt": "2026-11-23T12:47:41+00:00",
-      "salary": {
-        "min": 87000,
-        "max": 94000,
-        "currency": "EUR",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163939-smb-account-executive-france-remote",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163938",
-      "title": "Staff Technical Writer",
-      "company": "GitLab",
-      "location": "Canada, Poland, UK, USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure softwa",
-      "publishedAt": "2026-11-23T12:47:10+00:00",
-      "salary": {
-        "min": 139200,
-        "max": 235200,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163938-staff-technical-writer",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163937",
-      "title": "Senior Platform Engineer, Core Platform Team (100% Remote within Spain)",
-      "company": "Docplanner",
-      "location": "Spain",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Welcome to the good side of tech At Docplanner, we’re on a mission to help people live longer, healthier lives. We built the ultimate healthcare powerhouse: doctors partnered with AI. Having already built one of the world’s largest digital healthcare ecosystems—simplifying practice management for doctors and making care instantly accessible for millions of p",
-      "publishedAt": "2026-11-23T12:47:08+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163937-senior-platform-engineer-core-platform-team-100-remote-within-spain",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163935",
-      "title": "Sales Manager",
-      "company": "StackAdapt",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thin",
-      "publishedAt": "2026-11-23T12:47:06+00:00",
-      "salary": {
-        "min": 59027,
-        "max": 81162,
-        "currency": "GBP",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163935-sales-manager-8",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163933",
-      "title": "Mobile Developer - AI Finance Agent",
-      "company": "BJAK",
-      "location": "Sweden",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-      "publishedAt": "2026-11-23T12:47:04+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163933-mobile-developer-ai-finance-agent",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163932",
-      "title": "Actuarial Associate, UK",
-      "company": "Lemonade",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "We’re looking for a technically savvy Actuarial Pricing Associate to join the UK team and support pricing adequacy, accuracy, and competitiveness of our European products. You will contribute your actuarial expertise as part of an interdisciplinary team that includes data scientists, insurance Product and Underwriting professionals. Working in collaboration,",
-      "publishedAt": "2026-11-23T12:47:02+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163932-actuarial-associate-uk-3",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163930",
-      "title": "Solutions Consultant, Post Sales, Mid-Market",
-      "company": "Ramp",
-      "location": "Canada, USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving.",
-      "publishedAt": "2026-11-23T12:37:19+00:00",
-      "salary": {
-        "min": 168000,
-        "max": 231000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163930-solutions-consultant-post-sales-mid-market-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163929",
-      "title": "Product Owner",
-      "company": "Makai Labs",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "Product Owner About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people have had to learn and adapt to software. Makai creates solutions that adapt to people",
-      "publishedAt": "2026-11-23T12:36:58+00:00",
+      "excerpt": "THE OPPORTUNITY Join a team that’s changing financial services Zocks is the #1 AI assistant for financial advisors. We help advisors automate their operational work and grow their business. 5,000+ firms use Zocks to turn client conversations into completed work. We're a venture-backed team, building something that changes how financial advisors serve their c",
+      "publishedAt": "2026-12-05T07:48:16+00:00",
       "salary": {
         "min": 120000,
         "max": 130000,
         "currency": "USD",
         "period": "yearly"
       },
-      "url": "https://jobicy.com/jobs/163929-product-owner-4",
+      "url": "https://jobicy.com/jobs/167490-enterprise-customer-success-manager-14",
       "source": "Jobicy"
     },
     {
-      "id": "163928",
-      "title": "Senior Marketing Automation Specialist",
-      "company": "Anteriad",
+      "id": "167489",
+      "title": "Head of Privacy & Security",
+      "company": "Playlab",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Senior",
-      "excerpt": "Come Join Our Team At Anteriad and innovate the way B2B marketers make data-driven business decisions. About Anteriad We are not just another B2B solution provider. We're problem solvers. We believe that data is the key to unlocking effective solutions that span a range of marketing challenges - from customer acquisition to demand generation to&hellip;",
-      "publishedAt": "2026-11-23T12:36:56+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163928-senior-marketing-automation-specialist",
+      "excerpt": "About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to harnessing the potential of AI in education. We equip communities with AI tools and hands-on professional development that empowers educators & students to bui",
+      "publishedAt": "2026-12-05T07:48:13+00:00",
+      "salary": {
+        "min": 200000,
+        "max": 250000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/167489-head-of-privacy-security",
       "source": "Jobicy"
     },
     {
-      "id": "163926",
-      "title": "Manager, Account Executive, Strategic",
-      "company": "Ramp",
+      "id": "167488",
+      "title": "Enterprise Account Executive",
+      "company": "Humanly",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Director",
-      "excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving.",
-      "publishedAt": "2026-11-23T12:36:54+00:00",
+      "excerpt": "About Humanly Humanly builds AI-native hiring software that turns recruiting from a reactive scramble into a predictable system. Built for hourly, frontline, and high-volume hiring, we don't just give teams tools — we deliver pre-vetted, ready-to-hire candidates on demand. Our AI conducts over 9,000 interviews a day for hundreds of customers, including Micro",
+      "publishedAt": "2026-12-05T07:48:11+00:00",
       "salary": {
-        "min": 580000,
-        "max": 620000,
+        "min": 150000,
+        "max": 150000,
         "currency": "USD",
         "period": "yearly"
       },
-      "url": "https://jobicy.com/jobs/163926-manager-account-executive-strategic",
+      "url": "https://jobicy.com/jobs/167488-enterprise-account-executive-47",
       "source": "Jobicy"
     },
     {
-      "id": "163925",
-      "title": "Senior Azure Platform / DevOps Engineer",
-      "company": "Makai Labs",
+      "id": "167487",
+      "title": "Director, Marketing Technology",
+      "company": "Life360",
+      "location": "Canada, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch.&hellip;",
+      "publishedAt": "2026-12-05T07:48:09+00:00",
+      "salary": {
+        "min": 156000,
+        "max": 231000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/167487-director-marketing-technology-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "167486",
+      "title": "Enterprise Account Executive",
+      "company": "Socket",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
-      "level": "Senior",
-      "excerpt": "Senior Azure Platform / DevOps Engineer About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people have had to learn and adapt to software. Makai creates solu",
-      "publishedAt": "2026-11-23T12:36:53+00:00",
+      "level": "Director",
+      "excerpt": "About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love Socket (just check out their tweets to see for yourself!) Founded by Feross&hellip;",
+      "publishedAt": "2026-12-05T07:48:06+00:00",
       "salary": {
-        "min": 75,
-        "max": 100,
+        "min": 300000,
+        "max": 300000,
         "currency": "USD",
-        "period": "hourly"
+        "period": "yearly"
       },
-      "url": "https://jobicy.com/jobs/163925-senior-azure-platform-devops-engineer",
+      "url": "https://jobicy.com/jobs/167486-enterprise-account-executive-46",
       "source": "Jobicy"
     },
     {
-      "id": "163922",
-      "title": "Technical Consultant, Commercial",
-      "company": "Ramp",
+      "id": "164568",
+      "title": "Brazilian Subject Matter Expert in Home & Garden",
+      "company": "Welo Global",
+      "location": "Brazil",
+      "types": [
+        "Contract"
+      ],
+      "level": "Any",
+      "excerpt": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by se",
+      "publishedAt": "2026-12-05T03:11:59+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/164568-brazilian-subject-matter-expert-in-home-garden",
+      "source": "Jobicy"
+    },
+    {
+      "id": "164567",
+      "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
+      "company": "Welo Global",
+      "location": "Brazil",
+      "types": [
+        "Contract"
+      ],
+      "level": "Any",
+      "excerpt": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by se",
+      "publishedAt": "2026-12-05T03:11:57+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/164567-brazilian-subject-matter-expert-in-games-puzzles-play",
+      "source": "Jobicy"
+    },
+    {
+      "id": "165209",
+      "title": "Senior Software Engineer (Java)",
+      "company": "Binance",
+      "location": "Singapore",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offer",
+      "publishedAt": "2026-12-05T03:11:43+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/165209-senior-software-engineer-java-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158800",
+      "title": "AI Trainers Network - Swahili",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+      "publishedAt": "2026-12-05T03:11:27+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158798",
+      "title": "AI Trainers Network - Somali",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "types": [
+        "Contract"
+      ],
+      "level": "Any",
+      "excerpt": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+      "publishedAt": "2026-12-05T03:11:25+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158798-ai-trainers-network-somali",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158794",
+      "title": "AI Trainers Network - Romanian",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+      "publishedAt": "2026-12-05T03:11:23+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158794-ai-trainers-network-romanian",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158734",
+      "title": "AI Trainers Network - Irish",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+      "publishedAt": "2026-12-05T03:11:16+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158734-ai-trainers-network-irish",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159018",
+      "title": "Federal Enterprise Solution Architect",
+      "company": "Collibra",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Joining Collibra’s Public Sector team At Collibra Public Sector, our Professional Services team relies on Federal Solution Architects to deliver on customer expectations for the services we sell, working directly with customer key projects stakeholders throughout the entire customer journey. Ensuring growth, adoption and renewal, Federal Solution Architects ",
+      "publishedAt": "2026-12-05T03:10:00+00:00",
+      "salary": {
+        "min": 128000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/159018-federal-enterprise-solution-architect",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159014",
+      "title": "Business Development Representative (Queen's University)",
+      "company": "PolicyMe",
+      "location": "Canada",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Overview: We’re on a mission to modernize insurance, making it simpler, more accessible, and customer-first. The insurance industry is a $1T market that has remained largely untouched by the digital revolution, and PolicyMe is here to change that. As a remote-first, Toronto-based startup with big ambitions, we’re looking for a Business Development Representa",
+      "publishedAt": "2026-12-05T03:09:58+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/159014-business-development-representative-queens-university",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159012",
+      "title": "Commercial Counsel",
+      "company": "Collibra",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Any",
-      "excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving.",
-      "publishedAt": "2026-11-23T12:36:25+00:00",
+      "excerpt": "Joining Collibra’s Legal team Collibra is seeking a Commercial Counsel to join our high-impact Legal team. You will be a key individual responsible for drafting, negotiating, and closing enterprise SaaS, software, and technology-related agreements that power Collibra's growth. You will also spend part of your time working on privacy matters. This role provid",
+      "publishedAt": "2026-12-05T03:09:56+00:00",
       "salary": {
-        "min": 138400,
-        "max": 190300,
+        "min": 168000,
+        "max": 210000,
         "currency": "USD",
         "period": "yearly"
       },
-      "url": "https://jobicy.com/jobs/163922-technical-consultant-commercial-2",
+      "url": "https://jobicy.com/jobs/159012-commercial-counsel-3",
       "source": "Jobicy"
     },
     {
-      "id": "163921",
-      "title": "AI Engineer",
-      "company": "Makai Labs",
+      "id": "159011",
+      "title": "Head of MarTech & Growth",
+      "company": "Banyan Software",
+      "location": "Germany",
+      "types": [
+        "Part-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires and grows companies worldwide, honoring founder legacies and helping portfolio companies modernize through shared AI expertise and ",
+      "publishedAt": "2026-12-05T03:09:54+00:00",
+      "salary": {
+        "min": 70000,
+        "max": 100000,
+        "currency": "EUR",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/159011-head-of-martech-growth",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159007",
+      "title": "Field Service Technician",
+      "company": "Gatik AI",
       "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Gatik, the leader in autonomous middle-mile logistics, is revolutionizing the B2B supply chain with its autonomous transportation-as-a-service (ATaaS) solution and prioritizing safe, consistent deliveries while streamlining freight movement by reducing congestion. The company focuses on short-haul, B2B logistics for Fortune 500 retailers and in 2021 launched",
+      "publishedAt": "2026-12-05T03:09:52+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/159007-field-service-technician",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159004",
+      "title": "Hydrus - Session Director - Spanish (Argentina) - V2",
+      "company": "Welo Global",
+      "location": "Argentina",
+      "types": [
+        "Contract"
+      ],
+      "level": "Director",
+      "excerpt": "About the Project Project Hydrus is a scripted and conversational audio data collection project. The recordings produced help build natural, everyday-sounding synthesized voices for conversational AI products — voices that sound like real people talking, not scripted performances. As Session Director, you'll lead live recording sessions with Voice Contributo",
+      "publishedAt": "2026-12-05T03:09:50+00:00",
+      "salary": {
+        "min": 55,
+        "max": 55,
+        "currency": "USD",
+        "period": "hourly"
+      },
+      "url": "https://jobicy.com/jobs/159004-hydrus-session-director-spanish-argentina-v2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159003",
+      "title": "Global Head of Cloud Alliances",
+      "company": "Canonical",
+      "location": "EMEA, LATAM, Canada, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:09:48+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/159003-global-head-of-cloud-alliances",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159002",
+      "title": "Senior Financial Analyst (Clinical Solutions)",
+      "company": "Precision Medicine Group",
+      "location": "Brazil, Canada, Mexico",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "We’re expanding our Clinical Solutions Finance capabilities across the Americas, and we’re hiring a Senior Finance Analyst to join the team! As a Senior Finance Analyst you’ll work as a hybrid between a project budget analyst supporting the operational project teams financial activities, and an accountant supporting all general ledger functions and the month",
+      "publishedAt": "2026-12-05T03:09:45+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/159002-senior-financial-analyst-clinical-solutions",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159001",
+      "title": "Tech Lead",
+      "company": "Enumerate",
+      "location": "LATAM",
       "types": [
         "Contract"
       ],
       "level": "Senior",
-      "excerpt": "AI Engineer Who we are Makai Labs builds software that automates entire companies. We work across a diversified portfolio, which means our systems touch a wide range of domains, processes, and operational constraints. Our engineering team is small, senior, and high-output. We move fast, hold high standards, and trust each other to take ownership without&hell",
-      "publishedAt": "2026-11-23T12:36:23+00:00",
+      "excerpt": "The Tech Lead is responsible for translating product ideas and data science capabilities into production-ready AI solutions. This role partners closely with Product Management and the Data Science Leader to rapidly design, prototype, and ship AI-driven features that deliver measurable business value. This is a highly hands-on technical leadership role focuse",
+      "publishedAt": "2026-12-05T03:09:43+00:00",
       "salary": {
-        "min": 115000,
-        "max": 130000,
+        "min": 3500,
+        "max": 4500,
         "currency": "USD",
-        "period": "yearly"
+        "period": "monthly"
       },
-      "url": "https://jobicy.com/jobs/163921-ai-engineer-6",
+      "url": "https://jobicy.com/jobs/159001-tech-lead",
       "source": "Jobicy"
     },
     {
-      "id": "163920",
-      "title": "Marketing Data Insights Lead",
-      "company": "Anteriad",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "Come Join Our Team At Anteriad and innovate the way B2B marketers make data-driven business decisions. About Anteriad We are not just another B2B solution provider. We're problem solvers. We believe that data is the key to unlocking effective solutions that span a range of marketing challenges - from customer acquisition to demand generation to&hellip;",
-      "publishedAt": "2026-11-23T12:36:22+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163920-marketing-data-insights-lead",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163919",
-      "title": "Software Engineer, Security, Stablecoin",
-      "company": "Ramp",
-      "location": "USA",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Any",
-      "excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving.",
-      "publishedAt": "2026-11-23T12:36:20+00:00",
-      "salary": {
-        "min": 189000,
-        "max": 330000,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163919-software-engineer-security-stablecoin-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163918",
-      "title": "Senior Software Engineer",
-      "company": "Makai Labs",
+      "id": "159016",
+      "title": "Senior Product Designer",
+      "company": "NetBox Labs",
       "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Senior",
-      "excerpt": "About Makai Makai uses best-in-class Al and data to solve real-world operational and strategic challenges at scale. Our Makai Automation Platform consists of a library of pre-built components and modules to facilitate enterprise automation via a unified human-machine teaming interface. Until now, people have had to learn and adapt to software. Makai creates ",
-      "publishedAt": "2026-11-23T12:36:18+00:00",
+      "excerpt": "NetBox Labs seeks a Senior Product Designer to help shape the next generation of our platform. We are building products on top of the NetBox data model that help network teams put their data to work, from interactive maps of their network, to compliance on network intended design, to analytics and AI-driven workflows. This role&hellip;",
+      "publishedAt": "2026-12-05T03:09:37+00:00",
       "salary": {
-        "min": 150000,
+        "min": 175000,
+        "max": 195000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/159016-senior-product-designer-17",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159015",
+      "title": "Maintenance Planner",
+      "company": "Gatik AI",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Gatik, the leader in autonomous middle-mile logistics, is revolutionizing the B2B supply chain with its autonomous transportation-as-a-service (ATaaS) solution and prioritizing safe, consistent deliveries while streamlining freight movement by reducing congestion. The company focuses on short-haul, B2B logistics for Fortune 500 retailers and in 2021 launched",
+      "publishedAt": "2026-12-05T03:09:35+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/159015-maintenance-planner",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158995",
+      "title": "Staff Software Engineer, Tools & Systems",
+      "company": "Mozilla",
+      "location": "Spain",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
+      "publishedAt": "2026-12-05T03:09:33+00:00",
+      "salary": {
+        "min": 76000,
+        "max": 101000,
+        "currency": "EUR",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158995-staff-software-engineer-tools-systems",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158990",
+      "title": "Partner Manager, Nordics & Benelux",
+      "company": "Chainguard",
+      "location": "Denmark, Netherlands, Norway, Sweden",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, For",
+      "publishedAt": "2026-12-05T03:09:30+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158990-partner-manager-nordics-benelux",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158989",
+      "title": "Site Contracts and Budget Manager",
+      "company": "Precision Medicine Group",
+      "location": "Hungary, Poland, Romania, Serbia, Slovakia",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Precision for Medicine is looking for a Site Contracts and Budget Manager to join our European Team. The position can be fully remote from Poland, Slovakia, Serbia, Romania, or Hungary. Position Summary: The primary focus of this role is global clinical trial budget template development. You will be responsible for translating complex clinical trial protocol",
+      "publishedAt": "2026-12-05T03:09:29+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158989-site-contracts-and-budget-manager",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158985",
+      "title": "Staff Software Engineer, Firefox Enterprise",
+      "company": "Mozilla",
+      "location": "Germany",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
+      "publishedAt": "2026-12-05T03:09:26+00:00",
+      "salary": {
+        "min": 81000,
+        "max": 108000,
+        "currency": "EUR",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158985-staff-software-engineer-firefox-enterprise",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158982",
+      "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "types": [
+        "Contract"
+      ],
+      "level": "Senior",
+      "excerpt": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by se",
+      "publishedAt": "2026-12-05T03:09:24+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158981",
+      "title": "Senior Talent Acquisition Operations Specialist (Contract)",
+      "company": "Binance",
+      "location": "Hong Kong",
+      "types": [
+        "Contract"
+      ],
+      "level": "Senior",
+      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offer",
+      "publishedAt": "2026-12-05T03:09:22+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158981-senior-talent-acquisition-operations-specialist-contract",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158977",
+      "title": "Senior Card Product Manager",
+      "company": "Binance",
+      "location": "Hong Kong, Singapore",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offer",
+      "publishedAt": "2026-12-05T03:09:20+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158977-senior-card-product-manager",
+      "source": "Jobicy"
+    },
+    {
+      "id": "159000",
+      "title": "Hydrus - Session Director - Portuguese (BR) - V2",
+      "company": "Welo Global",
+      "location": "Brazil",
+      "types": [
+        "Contract"
+      ],
+      "level": "Director",
+      "excerpt": "About the Project Project Hydrus is a scripted and conversational audio data collection project. The recordings produced help build natural, everyday-sounding synthesized voices for conversational AI products — voices that sound like real people talking, not scripted performances. As Session Director, you'll lead live recording sessions with Voice Contributo",
+      "publishedAt": "2026-12-05T03:09:16+00:00",
+      "salary": {
+        "min": 50,
+        "max": 50,
+        "currency": "USD",
+        "period": "hourly"
+      },
+      "url": "https://jobicy.com/jobs/159000-hydrus-session-director-portuguese-br-v2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158999",
+      "title": "Financial Analyst",
+      "company": "Canonical",
+      "location": "LATAM, Canada, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "The role of a Financial Analyst at Canonical As a Financial Analyst, you'll be a core member of the FP&A Team and wider finance team. You will play a key part in our monthly business reviews, quarterly forecasting, annual planning, financial modeling, and continuously drive cross-functional business alignment. Our ideal candidate is a highly analytical&helli",
+      "publishedAt": "2026-12-05T03:09:13+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158999-financial-analyst-5",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158996",
+      "title": "Cloud Operations Engineer",
+      "company": "Varicent",
+      "location": "Mexico",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "At Varicent, we’re not just transforming the Sales Performance Management (SPM) market—we’re redefining how organizations achieve revenue success. Our cutting-edge SaaS solutions empower revenue leaders globally to design smarter go-to-market strategies, maximize seller performance, and unlock untapped potential. Varicent stands at the forefront of innovatio",
+      "publishedAt": "2026-12-05T03:09:09+00:00",
+      "salary": {
+        "min": 450900,
+        "max": 591700,
+        "currency": "MXN",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158996-cloud-operations-engineer-3",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158971",
+      "title": "Senior Marketing Manager - Japan (Contract)",
+      "company": "Mozilla",
+      "location": "Japan",
+      "types": [
+        "Contract"
+      ],
+      "level": "Senior",
+      "excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
+      "publishedAt": "2026-12-05T03:09:08+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158971-senior-marketing-manager-japan-contract",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158969",
+      "title": "Senior Clinical Research Associate (Argentina)",
+      "company": "Precision Medicine Group",
+      "location": "Argentina",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "We’re expanding our capabilities across Latin America, and we’re hiring a Senior Clinical Research Associate to support critical studies across Argentina! As a Senior CRA you'll posses a wide-ranging and broad experience handling our most complex and advanced assignments. Responsibilities will be dependent upon the type and timing of the program to which the",
+      "publishedAt": "2026-12-05T03:09:06+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158969-senior-clinical-research-associate-argentina",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158966",
+      "title": "Senior Clinical Data Manager",
+      "company": "Precision Medicine Group",
+      "location": "Mexico",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile, and Peru, and we’re looking for an experienced Clinical Data Manager to help build the foundation of our growing LATAM Data Management team, ensuring the delivery of high-quality clinical data that drives successful clinical trials and accelerates innovative therapies to patients. Position Su",
+      "publishedAt": "2026-12-05T03:09:03+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158966-senior-clinical-data-manager",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158963",
+      "title": "Project Support Specialist II (LATAM)",
+      "company": "Precision Medicine Group",
+      "location": "LATAM",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile, and Peru, and we’re looking for a Project Support Specialist to join our growing team! The Project Support Specialist II (PSS II) serves as a member of the project team providing cross-functional support with the goal of making a positive impact on the studies to which they&hellip;",
+      "publishedAt": "2026-12-05T03:09:01+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158963-project-support-specialist-ii-latam",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158962",
+      "title": "Mid-Market Account Executive, Americas",
+      "company": "Customer.io",
+      "location": "LATAM, Canada, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Hello, I’m Steve, Director of Sales at Customer.io! We're expanding our sales team in the United States and seeking motivated and successful Account Executives at the Mid-Market level to join us! This role offers a unique opportunity to take your sales career to the next level, with potential for upward mobility. As an Account Executive,&hellip;",
+      "publishedAt": "2026-12-05T03:08:59+00:00",
+      "salary": {
+        "min": 95000,
+        "max": 95000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158962-mid-market-account-executive-americas-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158961",
+      "title": "Business Solutions Partner - Enterprise AI",
+      "company": "6sense",
+      "location": "Costa Rica",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay&hellip;",
+      "publishedAt": "2026-12-05T03:08:57+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158961-business-solutions-partner-enterprise-ai",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158980",
+      "title": "English to Lao Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "types": [
+        "Contract"
+      ],
+      "level": "Senior",
+      "excerpt": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by se",
+      "publishedAt": "2026-12-05T03:08:52+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158976",
+      "title": "English to Korean linguist for Patent",
+      "company": "Welo Global",
+      "location": "Canada, China, Japan, South Korea",
+      "types": [
+        "Contract"
+      ],
+      "level": "Any",
+      "excerpt": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 250 languages with a growing network of over 400,000 in-count",
+      "publishedAt": "2026-12-05T03:08:50+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158976-english-to-korean-linguist-for-patent",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158973",
+      "title": "RWA Growth Specialist",
+      "company": "Binance",
+      "location": "Hong Kong",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offer",
+      "publishedAt": "2026-12-05T03:08:49+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158973-rwa-growth-specialist",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158972",
+      "title": "Chinese Translator",
+      "company": "Welo Global",
+      "location": "China",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual conten",
+      "publishedAt": "2026-12-05T03:08:46+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158972-chinese-translator",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158949",
+      "title": "Direct Tax Lead",
+      "company": "Elevenlabs",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
+      "publishedAt": "2026-12-05T03:08:44+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158949-direct-tax-lead",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158948",
+      "title": "Product Manager - Ubuntu",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:43+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158948-product-manager-ubuntu",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158946",
+      "title": "Product Manager - Security",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:41+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158946-product-manager-security-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158944",
+      "title": "Product Manager - Data",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:39+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158944-product-manager-data",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158960",
+      "title": "Senior Software Engineer, Backend",
+      "company": "Flex",
+      "location": "Brazil",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Flex is building the AI-native private bank for business owners. We’re re-architecting the entire financial system for entrepreneurs—from the first dollar a business earns to how that value compounds, moves, and is ultimately spent in real life. Banking, credit, payments, personal finance, and financial operations—rebuilt from the ground up as a single, inte",
+      "publishedAt": "2026-12-05T03:08:30+00:00",
+      "salary": {
+        "min": 55000,
+        "max": 100000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158960-senior-software-engineer-backend-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158955",
+      "title": "Finance Systems Lead",
+      "company": "Elevenlabs",
+      "location": "Belgium, France, Poland, UK",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
+      "publishedAt": "2026-12-05T03:08:28+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158955-finance-systems-lead",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158954",
+      "title": "Python Software Engineer - Ubuntu Hardware Certification Team",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Canonical is hiring a Python Software Engineer to join the Certification team, who make the tools which enable us to know that a desktop, laptop, server or IoT device is working properly. We work at the interface of hardware and software, so the ideal candidate is a Python developer familiar with hardware. The Certification team&hellip;",
+      "publishedAt": "2026-12-05T03:08:26+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158954-python-software-engineer-ubuntu-hardware-certification-team",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158953",
+      "title": "Equity Administrator",
+      "company": "Elevenlabs",
+      "location": "Europe, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
+      "publishedAt": "2026-12-05T03:08:24+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158953-equity-administrator-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158952",
+      "title": "Python Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and i",
+      "publishedAt": "2026-12-05T03:08:22+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158952-python-software-engineer-commercial-systems",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158950",
+      "title": "Product Marketing Lead",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:20+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158950-product-marketing-lead-4",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158929",
+      "title": "Senior Accountant",
+      "company": "Elevenlabs",
+      "location": "Poland",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
+      "publishedAt": "2026-12-05T03:08:18+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158929-senior-accountant-8",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158927",
+      "title": "Director, Sales & Operations Planning",
+      "company": "hims &#038; hers",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are&hellip;",
+      "publishedAt": "2026-12-05T03:08:16+00:00",
+      "salary": {
+        "min": 190000,
+        "max": 210000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158927-director-sales-operations-planning",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158924",
+      "title": "Global Field & Event Marketing Lead",
+      "company": "Nash",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Nash is the autonomic logistics platform. Self-optimizing, self-healing AI Agents unify decisioning and execution across fleets, carriers, and fulfillment networks. Set the objective, and the system runs until you hit it. We’re 1,000+ customers across 20+ countries, backed by a16z and Y Combinator. About this role Nash is hiring its first global field and ev",
+      "publishedAt": "2026-12-05T03:08:14+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158924-global-field-event-marketing-lead",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158942",
+      "title": "Product Manager - Cloud",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:10+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158942-product-manager-cloud",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158940",
+      "title": "Product Manager - AI",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:08+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158940-product-manager-ai",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158938",
+      "title": "Product Manager",
+      "company": "Canonical",
+      "location": "EMEA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:06+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158938-product-manager-12",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158935",
+      "title": "Organisational Development Associate",
+      "company": "Canonical",
+      "location": "EMEA, LATAM, Canada, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, an",
+      "publishedAt": "2026-12-05T03:08:04+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158935-organisational-development-associate",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158930",
+      "title": "Observability Engineering Manager",
+      "company": "Canonical",
+      "location": "EMEA, Canada, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, a",
+      "publishedAt": "2026-12-05T03:08:02+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158930-observability-engineering-manager",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158913",
+      "title": "Enterprise Solutions Consultant/Regional Launcher, LATAM",
+      "company": "Nash",
+      "location": "LATAM",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "ABOUT NASH Nash is last-mile delivery infrastructure. We help the world's largest retailers and commerce companies orchestrate, optimize, and manage their delivery operations. Founded in San Francisco in 2021, backed by Andreessen Horowitz and Y Combinator, Nash works with enterprise customers across North America, Europe, APAC, and the Middle East. Our plat",
+      "publishedAt": "2026-12-05T03:08:00+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158913-enterprise-solutions-consultant-regional-launcher-latam",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158911",
+      "title": "Head of Accounting (Controller)",
+      "company": "ClassDojo",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "ClassDojo's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use it to share what’s happening throughout the day through photos, videos, and messages that make parent",
+      "publishedAt": "2026-12-05T03:07:58+00:00",
+      "salary": {
+        "min": 187000,
+        "max": 300000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158911-head-of-accounting-controller",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158908",
+      "title": "Senior Manager, Global Procurement (Hard Home)",
+      "company": "Quince",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably. We deliver on that mission through a unique manufacturer-to-consumer (M2C) model eliminating the layers of trad",
+      "publishedAt": "2026-12-05T03:07:56+00:00",
+      "salary": {
+        "min": 164000,
+        "max": 240000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158908-senior-manager-global-procurement-hard-home",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158907",
+      "title": "Global Total Rewards Lead",
+      "company": "Dataiku",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud infrastructure, and AI services, Dataiku c",
+      "publishedAt": "2026-12-05T03:07:53+00:00",
+      "salary": {
+        "min": 230000,
+        "max": 260000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158907-global-total-rewards-lead",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158923",
+      "title": "Principal Data Architect",
+      "company": "Caylent",
+      "location": "Brazil",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology",
+      "publishedAt": "2026-12-05T03:07:49+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158923-principal-data-architect",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158922",
+      "title": "Head of Legal",
+      "company": "ClassDojo",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "About Dojo Dojo started as a simple way for teachers to show parents what happened in class. Today it's used in 95% of US K-8 schools and by 1 in 4 American families, and reaches about 50 million kids in 180 countries. We got here with around 220 people and have never paid for a&hellip;",
+      "publishedAt": "2026-12-05T03:07:47+00:00",
+      "salary": {
+        "min": 220000,
+        "max": 325000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158922-head-of-legal",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158920",
+      "title": "Senior Manager, Global Procurement (Soft Home - Bedding)",
+      "company": "Quince",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably. We deliver on that mission through a unique manufacturer-to-consumer (M2C) model eliminating the layers of trad",
+      "publishedAt": "2026-12-05T03:07:45+00:00",
+      "salary": {
+        "min": 164000,
+        "max": 240000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158920-senior-manager-global-procurement-soft-home-bedding",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158918",
+      "title": "Account Executive, Insurance",
+      "company": "Brain Co.",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Our Mission Rebuild how the world works, to make institutions work better for the people they serve. About Brain Co. Brain Co. builds AI-native operating systems for large, regulated institutions. Each system is built for a specific industry, powered by agents that push real workflows forward. Underneath it all is Atlas, our proprietary platform that&hellip;",
+      "publishedAt": "2026-12-05T03:07:43+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158918-account-executive-insurance",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158916",
+      "title": "Paid Media Influencer Analyst",
+      "company": "hims &#038; hers",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Any",
+      "excerpt": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are&hellip;",
+      "publishedAt": "2026-12-05T03:07:41+00:00",
+      "salary": {
+        "min": 75000,
+        "max": 90000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158916-paid-media-influencer-analyst",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158900",
+      "title": "Account Executive - Southeast",
+      "company": "StackAdapt",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thin",
+      "publishedAt": "2026-12-05T03:07:40+00:00",
+      "salary": {
+        "min": 92000,
+        "max": 126500,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158900-account-executive-southeast",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158899",
+      "title": "Product at Nash",
+      "company": "Nash",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Product at Nash The Role Join Nash, an autonomic logistics platform helping enterprises plan, execute, and manage deliveries across diverse fleets, partners, and networks. As a Product Manager, you’ll be at the heart of shaping innovative logistics solutions powered by advanced AI models and integrations. You’ll drive the product vision, collaborating closel",
+      "publishedAt": "2026-12-05T03:07:38+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158899-product-at-nash",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158898",
+      "title": "Forward Deployed Product Manager",
+      "company": "Caylent",
+      "location": "Canada",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology",
+      "publishedAt": "2026-12-05T03:07:36+00:00",
+      "salary": {
+        "min": 155000,
+        "max": 170000,
+        "currency": "CAD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158898-forward-deployed-product-manager",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158897",
+      "title": "Business Development Representative, BDR",
+      "company": "Braze",
+      "location": "Mexico",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth on a global scale while striving for greater equity and opportunity – inside and outside ",
+      "publishedAt": "2026-12-05T03:07:34+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158897-business-development-representative-bdr-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158906",
+      "title": "Account Executive, Financial Services",
+      "company": "Brain Co.",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Our Mission Rebuild how the world works, to make institutions work better for the people they serve. About Brain Co. Brain Co. builds AI-native operating systems for large, regulated institutions. Each system is built for a specific industry, powered by agents that push real workflows forward. Underneath it all is Atlas, our proprietary platform that&hellip;",
+      "publishedAt": "2026-12-05T03:07:29+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158906-account-executive-financial-services-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158905",
+      "title": "Strategic Account Executive, Financial Institutions, Brazil",
+      "company": "CertiK",
+      "location": "Brazil",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "About CertiKBorn from groundbreaking research at Columbia and Yale, CertiK has grown to become the largest Web3 security platform, combining proprietary models with comprehensive security solutions and end-to-end toolkits to support the full lifecycle of Web3 development. Founded in 2017 and headquartered in New York City, CertiK provides a wide range of ser",
+      "publishedAt": "2026-12-05T03:07:28+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158905-strategic-account-executive-financial-institutions-brazil",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158904",
+      "title": "Director, Technology Communications, Hims & Hers",
+      "company": "hims &#038; hers",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are&hellip;",
+      "publishedAt": "2026-12-05T03:07:26+00:00",
+      "salary": {
+        "min": 190000,
+        "max": 230000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158904-director-technology-communications-hims-hers",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158901",
+      "title": "Vendor Relations Manager",
+      "company": "Quartzy",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Quartzy is seeking a Vendor Relations Manager to build, manage, and grow strategic supplier relationships across our Life Sciences & Chemicals portfolios. You’ll drive growth and profitability by strengthening existing partnerships, identifying new opportunities, and bringing on strategic suppliers that expand and enhance our product portfolio. Quartzy is a ",
+      "publishedAt": "2026-12-05T03:07:24+00:00",
+      "salary": {
+        "min": 100000,
+        "max": 125000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158901-vendor-relations-manager",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158884",
+      "title": "Partnership Engagement and Communications Manager",
+      "company": "CodePath",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "CodePath is the largest educator of college computer science students in the country. We've trained over 50,000 students from more than 1,000 universities. Our partners include Amazon, Google, and other leading technology companies. After nearly a decade of training technical talent, we launched a $150M initiative with Anthropic to prepare people for careers",
+      "publishedAt": "2026-12-05T03:07:22+00:00",
+      "salary": {
+        "min": 85000,
+        "max": 110000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158884-partnership-engagement-and-communications-manager",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158882",
+      "title": "Audio Recording Project - Cantonese (Hong Kong)",
+      "company": "Welo Global",
+      "location": "Hong Kong",
+      "types": [
+        "Contract"
+      ],
+      "level": "Any",
+      "excerpt": "We are looking for fluent Cantonese (Hong Kong) speakers to participate in a scripted audio data collection project. This is a remote, freelance opportunity that's simple, flexible, and a great way to earn extra money while contributing to future AI and voice technology. PROJECT OVERVIEW Language: Cantonese (Hong Kong) Duration: Approx. 50 minutes of total&h",
+      "publishedAt": "2026-12-05T03:07:20+00:00",
+      "salary": {
+        "min": 18,
+        "max": 18,
+        "currency": "",
+        "period": "hourly"
+      },
+      "url": "https://jobicy.com/jobs/158882-audio-recording-project-cantonese-hong-kong",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158879",
+      "title": "GTM Engineer, Marketing",
+      "company": "Tremendous",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We’re trusted by 20,000 leading organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. In both our product and our workplace, we’re intentional about making work more efficient,&hel",
+      "publishedAt": "2026-12-05T03:07:18+00:00",
+      "salary": {
+        "min": 135000,
         "max": 180000,
         "currency": "USD",
         "period": "yearly"
       },
-      "url": "https://jobicy.com/jobs/163918-senior-software-engineer-29",
+      "url": "https://jobicy.com/jobs/158879-gtm-engineer-marketing",
       "source": "Jobicy"
     },
     {
-      "id": "163913",
-      "title": "Product Manager - Security",
-      "company": "Nebius",
-      "location": "Europe",
+      "id": "158877",
+      "title": "Senior Forward Deployed Engineer (Full-Stack)",
+      "company": "dscout",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Google, Amazon, Facebook, Meta, Spotify, AirBnB). Our tools help teams deeply unde",
+      "publishedAt": "2026-12-05T03:07:16+00:00",
+      "salary": {
+        "min": 250000,
+        "max": 400000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158877-senior-forward-deployed-engineer-full-stack",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158891",
+      "title": "Senior Manager, Global Procurement (Bags and Accessories)",
+      "company": "Quince",
+      "location": "USA",
       "types": [
         "Full-Time"
       ],
       "level": "Senior",
-      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. ",
-      "publishedAt": "2026-11-23T10:28:49+00:00",
+      "excerpt": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably. We deliver on that mission through a unique manufacturer-to-consumer (M2C) model eliminating the layers of trad",
+      "publishedAt": "2026-12-05T03:07:10+00:00",
+      "salary": {
+        "min": 164000,
+        "max": 240000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158891-senior-manager-global-procurement-bags-and-accessories",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158890",
+      "title": "Director, Sales Engineering",
+      "company": "Dataiku",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud infrastructure, and AI services, Dataiku c",
+      "publishedAt": "2026-12-05T03:07:08+00:00",
+      "salary": {
+        "min": 187000,
+        "max": 234000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158890-director-sales-engineering-2",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158889",
+      "title": "AI Application Security Engineer",
+      "company": "Brain Co.",
+      "location": "UK, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Our Mission Rebuild how the world works, to make institutions work better for the people they serve. About Brain Co. Brain Co. builds AI-native operating systems for large, regulated institutions. Each system is built for a specific industry, powered by agents that push real workflows forward. Underneath it all is Atlas, our proprietary platform that&hellip;",
+      "publishedAt": "2026-12-05T03:07:06+00:00",
       "salary": null,
-      "url": "https://jobicy.com/jobs/163913-product-manager-security-3",
+      "url": "https://jobicy.com/jobs/158889-ai-application-security-engineer",
       "source": "Jobicy"
     },
     {
-      "id": "163912",
-      "title": "Senior Third Party Risk Manager",
-      "company": "Monzo",
-      "location": "UK",
+      "id": "158858",
+      "title": "AI Data Annotator - French (Canada)",
+      "company": "Welo Global",
+      "location": "Canada",
       "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint&hellip;",
-      "publishedAt": "2026-11-23T10:28:32+00:00",
-      "salary": {
-        "min": 85000,
-        "max": 115000,
-        "currency": "GBP",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163912-senior-third-party-risk-manager",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163911",
-      "title": "Senior Sales Engineer, UK",
-      "company": "Cribl",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice,&hellip;",
-      "publishedAt": "2026-11-23T10:28:30+00:00",
-      "salary": {
-        "min": 95000,
-        "max": 127000,
-        "currency": "GBP",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163911-senior-sales-engineer-uk-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163910",
-      "title": "Offensive Security Engineer",
-      "company": "Nebius",
-      "location": "Europe",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. ",
-      "publishedAt": "2026-11-23T10:28:28+00:00",
-      "salary": null,
-      "url": "https://jobicy.com/jobs/163910-offensive-security-engineer-3",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163909",
-      "title": "Lead Product Designer, Growth",
-      "company": "Monzo",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Director",
-      "excerpt": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint&hellip;",
-      "publishedAt": "2026-11-23T10:28:10+00:00",
-      "salary": {
-        "min": 90000,
-        "max": 120000,
-        "currency": "GBP",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163909-lead-product-designer-growth-2",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163908",
-      "title": "Senior Customer Success Engineer",
-      "company": "Cribl",
-      "location": "UK",
-      "types": [
-        "Full-Time"
-      ],
-      "level": "Senior",
-      "excerpt": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice,&hellip;",
-      "publishedAt": "2026-11-23T10:28:08+00:00",
-      "salary": {
-        "min": 80400,
-        "max": 95000,
-        "currency": "GBP",
-        "period": "yearly"
-      },
-      "url": "https://jobicy.com/jobs/163908-senior-customer-success-engineer-3",
-      "source": "Jobicy"
-    },
-    {
-      "id": "163907",
-      "title": "Network Security Engineer",
-      "company": "Nebius",
-      "location": "Europe",
-      "types": [
-        "Full-Time"
+        "Contract"
       ],
       "level": "Any",
-      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. ",
-      "publishedAt": "2026-11-23T10:28:06+00:00",
+      "excerpt": "OVERVIEW We are seeking skilled and detail-oriented individuals to join our team as AI Data Annotators. In this role, you will be responsible for performing rating and annotation work that is essential to our AI development process. If you are meticulous and passionate about contributing to the advancement of AI technology, we invite you to&hellip;",
+      "publishedAt": "2026-12-05T03:07:02+00:00",
       "salary": null,
-      "url": "https://jobicy.com/jobs/163907-network-security-engineer-2",
+      "url": "https://jobicy.com/jobs/158858-ai-data-annotator-french-canada",
       "source": "Jobicy"
     },
     {
-      "id": "163906",
-      "title": "Pre-Sales Engineer Romania",
-      "company": "Ajax Systems",
-      "location": "Romania",
+      "id": "158856",
+      "title": "Senior Compliance Analyst",
+      "company": "OKX",
+      "location": "Argentina",
       "types": [
         "Full-Time"
       ],
       "level": "Senior",
-      "excerpt": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax product portfolio includes 280 devices for intrusion&hellip;",
-      "publishedAt": "2026-11-23T10:28:04+00:00",
+      "excerpt": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large&hellip;",
+      "publishedAt": "2026-12-05T03:07:00+00:00",
       "salary": null,
-      "url": "https://jobicy.com/jobs/163906-pre-sales-engineer-romania",
+      "url": "https://jobicy.com/jobs/158856-senior-compliance-analyst",
       "source": "Jobicy"
     },
     {
-      "id": "163905",
-      "title": "Strategic Account Executive, Life Science",
-      "company": "Databricks",
-      "location": "Denmark",
+      "id": "158874",
+      "title": "AI Trainers Network - English (Unites States)",
+      "company": "Welo Global",
+      "location": "USA",
+      "types": [
+        "Contract"
+      ],
+      "level": "Any",
+      "excerpt": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+      "publishedAt": "2026-12-05T03:06:56+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158874-ai-trainers-network-english-unites-states",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158872",
+      "title": "Senior Talent Acquisition Manager",
+      "company": "OKX",
+      "location": "EMEA",
       "types": [
         "Full-Time"
       ],
       "level": "Director",
-      "excerpt": "SLSQ327R4 Do you want to help solve the world's toughest problems with big data and AI? This is what we do every day at Databricks. We are looking for a creative, execution-oriented Strategic Account Executive to join the team to maximise the phenomenal market opportunity that exists for Databricks within the Life Science industry. Your&hellip;",
-      "publishedAt": "2026-11-23T10:28:02+00:00",
+      "excerpt": "About the Opportunity Our recruiting team is a core strategic driver of OKX's success. We build the foundation of our future by hiring extraordinary talent who share our mission of building an inclusive future of finance. We are looking for a Senior Talent Acquisition Manager to partner with our core business teams as we expand&hellip;",
+      "publishedAt": "2026-12-05T03:06:54+00:00",
       "salary": null,
-      "url": "https://jobicy.com/jobs/163905-strategic-account-executive-life-science-2",
+      "url": "https://jobicy.com/jobs/158872-senior-talent-acquisition-manager",
       "source": "Jobicy"
     },
     {
-      "id": "163904",
-      "title": "Business Services Assistant",
-      "company": "Ping Identity",
-      "location": "UK",
+      "id": "158871",
+      "title": "Senior Product Designer, Foundations",
+      "company": "Tremendous",
+      "location": "LATAM, Canada, USA",
       "types": [
         "Full-Time"
       ],
+      "level": "Director",
+      "excerpt": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researchers, marketers, HR teams, nonprofits, and platform businesses) rave about how f",
+      "publishedAt": "2026-12-05T03:06:52+00:00",
+      "salary": {
+        "min": 200000,
+        "max": 265000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158871-senior-product-designer-foundations",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158869",
+      "title": "Customer Research Advisor",
+      "company": "dscout",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Google, Amazon, Facebook, Meta, Spotify, AirBnB). Our tools help teams deeply unde",
+      "publishedAt": "2026-12-05T03:06:50+00:00",
+      "salary": {
+        "min": 75000,
+        "max": 80000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158869-customer-research-advisor",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158866",
+      "title": "AI Trainers Network - English (Canada)",
+      "company": "Welo Global",
+      "location": "Canada",
+      "types": [
+        "Contract"
+      ],
       "level": "Any",
-      "excerpt": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They&hellip;",
-      "publishedAt": "2026-11-23T10:28:00+00:00",
+      "excerpt": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+      "publishedAt": "2026-12-05T03:06:48+00:00",
       "salary": null,
-      "url": "https://jobicy.com/jobs/163904-business-services-assistant",
+      "url": "https://jobicy.com/jobs/158866-ai-trainers-network-english-canada",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158864",
+      "title": "Senior Compliance Manager, Tokenized Securities Venue (Americas)",
+      "company": "OKX",
+      "location": "LATAM, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large&hellip;",
+      "publishedAt": "2026-12-05T03:06:46+00:00",
+      "salary": null,
+      "url": "https://jobicy.com/jobs/158864-senior-compliance-manager-tokenized-securities-venue-americas",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158863",
+      "title": "People Operations Manager",
+      "company": "Tremendous",
+      "location": "LATAM, Canada, USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Senior",
+      "excerpt": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researchers, marketers, HR teams, nonprofits, and platform businesses) rave about how f",
+      "publishedAt": "2026-12-05T03:06:44+00:00",
+      "salary": {
+        "min": 130000,
+        "max": 175000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158863-people-operations-manager-4",
+      "source": "Jobicy"
+    },
+    {
+      "id": "158861",
+      "title": "AI Research Engineer",
+      "company": "dscout",
+      "location": "USA",
+      "types": [
+        "Full-Time"
+      ],
+      "level": "Director",
+      "excerpt": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Google, Amazon, Facebook, Meta, Spotify, AirBnB). Our tools help teams deeply unde",
+      "publishedAt": "2026-12-05T03:06:42+00:00",
+      "salary": {
+        "min": 250000,
+        "max": 400000,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://jobicy.com/jobs/158861-ai-research-engineer",
       "source": "Jobicy"
     }
   ]
